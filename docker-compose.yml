@@ -1,0 +1,45 @@
+# Two services and one one-shot job.
+#
+# `index` builds the evidence index from the corpus into the shared artifacts
+# volume; `api` waits for it to finish and then serves. v0.1's compose file had a
+# single service that silently served an empty index on a fresh clone, which is
+# why nothing ever exercised it. This one is checked by `docker compose config`
+# in CI and booted by the `docker` job there.
+services:
+  index:
+    build: .
+    command: ["python", "scripts/index_corpus.py", "--corpus", "/app/corpus", "--artifacts", "/app/artifacts"]
+    environment:
+      GT_CORPUS: /app/corpus
+      GT_ARTIFACTS: /app/artifacts
+    volumes:
+      - ./corpus:/app/corpus:ro
+      - artifacts:/app/artifacts
+    restart: "no"
+
+  api:
+    build: .
+    depends_on:
+      index:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      GT_CORPUS: /app/corpus
+      GT_ARTIFACTS: /app/artifacts
+      # Unset by default: the offline drafter runs. Set GT_LLM=gemini and
+      # GEMINI_API_KEY in the environment to use the prose path.
+      GT_LLM: ${GT_LLM:-auto}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    volumes:
+      - ./corpus:/app/corpus:ro
+      - artifacts:/app/artifacts
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  artifacts:

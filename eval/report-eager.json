@@ -1,0 +1,2685 @@
+{
+  "mode": "eager",
+  "corpus": "/workspace/corpus",
+  "index": {
+    "chunks": 1402,
+    "repos": [
+      "Trust-Guard",
+      "cpp-tcp-udp-epoll-server",
+      "cpp-thread-pool-scheduler",
+      "delivery-allocation",
+      "groweasy-csv-importer",
+      "payment-webhook-ledger"
+    ],
+    "kinds": {
+      "other": 32,
+      "config": 35,
+      "readme": 114,
+      "code": 1062,
+      "test": 118,
+      "ci": 5,
+      "benchmark": 34,
+      "schema": 2
+    },
+    "artefacts": {
+      "docker": 20,
+      "import": 488,
+      "symbol": 471,
+      "route": 51,
+      "dependency": 110,
+      "test": 118,
+      "lockfile": 76,
+      "build": 17,
+      "ci": 28,
+      "benchmark": 182,
+      "schema": 5
+    },
+    "embedder": "hashing-tfidf",
+    "dim": 4096
+  },
+  "metrics": {
+    "jds": 20,
+    "requirements": 142,
+    "drafted": 142,
+    "accepted": 0,
+    "rewritten": 0,
+    "refused": 142,
+    "accepted_supported": 0,
+    "accepted_unsupported": 0,
+    "accepted_unlabelled": 0,
+    "supported_requirements": 124,
+    "covered_supported": 0,
+    "skipped": 0,
+    "no_draft_rate": 0.0,
+    "supported_claim_rate": 0.0,
+    "false_accept_rate": 0.0,
+    "coverage": 0.0,
+    "refusal_rate": 1.0,
+    "unlabelled_share": 0.0,
+    "accepted_by_span": 0,
+    "accepted_by_paraphrase": 0,
+    "ground_counts": {}
+  },
+  "rows": [
+    {
+      "jd_id": "jd01",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Associate Agentic Application Developer",
+      "drafted": 8,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 8,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 6,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "langgraph",
+        "mcp",
+        "vector-db",
+        "rest",
+        "pytest",
+        "docker",
+        "postgresql"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 8
+    },
+    {
+      "jd_id": "jd02",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "AI Engineer, Retrieval",
+      "drafted": 6,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 6,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 4,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "rag",
+        "vector-db",
+        "llm-api",
+        "fastapi",
+        "docker"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 6
+    },
+    {
+      "jd_id": "jd03",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Python Backend Engineer",
+      "drafted": 8,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 8,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 10,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "fastapi",
+        "postgresql",
+        "redis",
+        "docker",
+        "unit-testing",
+        "rest",
+        "code-review"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 8
+    },
+    {
+      "jd_id": "jd04",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Backend Engineer, Payments",
+      "drafted": 6,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 6,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 9,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "node",
+        "typescript",
+        "postgresql",
+        "hmac",
+        "pytest",
+        "docker"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 6
+    },
+    {
+      "jd_id": "jd05",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Full-Stack Developer",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 9,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "javascript",
+        "typescript",
+        "express",
+        "next.js",
+        "rest",
+        "docker",
+        "git"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd06",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Machine Learning Engineer, Classical ML",
+      "drafted": 6,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 6,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 5,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "scikit-learn",
+        "llm-eval",
+        "embeddings",
+        "pytest",
+        "docker"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 6
+    },
+    {
+      "jd_id": "jd07",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Platform / DevOps Engineer",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 3,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "docker",
+        "kubernetes",
+        "terraform",
+        "aws",
+        "ci",
+        "linux",
+        "observability"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd08",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "C++ Systems Engineer",
+      "drafted": 9,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 9,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 10,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "c++",
+        "cmake",
+        "unit-testing",
+        "concurrency",
+        "linux",
+        "tcp-ip",
+        "data-structures",
+        "os-concepts",
+        "git"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 9
+    },
+    {
+      "jd_id": "jd09",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Backend Engineer, Distributed Systems",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 4,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "postgresql",
+        "redis",
+        "concurrency",
+        "system-design",
+        "microservices",
+        "kafka"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd10",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Application Security Engineer",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 7,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "ssrf",
+        "owasp",
+        "hmac",
+        "jwt",
+        "linux",
+        "docker"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd11",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "LLM Application Engineer",
+      "drafted": 6,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 6,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 4,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "llm-api",
+        "llm-eval",
+        "embeddings",
+        "langchain",
+        "fastapi"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 6
+    },
+    {
+      "jd_id": "jd12",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Data Engineer",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 4,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "sql",
+        "postgresql",
+        "spark",
+        "airflow",
+        "kafka",
+        "docker"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd13",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Frontend Engineer, React",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 7,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "react",
+        "javascript",
+        "typescript",
+        "next.js",
+        "rest",
+        "vitest",
+        "git"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd14",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "MLOps Engineer",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 3,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "docker",
+        "kubernetes",
+        "mlflow",
+        "prometheus",
+        "ci",
+        "aws"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd15",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Graduate Software Engineer",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 8,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "c++",
+        "data-structures",
+        "os-concepts",
+        "oop",
+        "sql",
+        "unit-testing"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd16",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Agentic AI Intern",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 5,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "langgraph",
+        "mcp",
+        "rag",
+        "python",
+        "llm-api",
+        "rest",
+        "docker"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd17",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "API Engineer",
+      "drafted": 8,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 8,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 8,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "rest",
+        "fastapi",
+        "postgresql",
+        "docker",
+        "ci",
+        "pytest",
+        "python",
+        "jwt"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 8
+    },
+    {
+      "jd_id": "jd18",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Backend Engineer, Low Latency",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 4,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "concurrency",
+        "postgresql",
+        "redis",
+        "python",
+        "system-design",
+        "observability",
+        "kafka"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd19",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "AI Product Engineer",
+      "drafted": 7,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 7,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 5,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "python",
+        "react",
+        "typescript",
+        "llm-api",
+        "vector-db",
+        "rag",
+        "docker"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 7
+    },
+    {
+      "jd_id": "jd20",
+      "accepted_by": [],
+      "grounds": [],
+      "title": "Graduate Software Engineer, Fintech",
+      "drafted": 8,
+      "accepted": 0,
+      "rewritten": 0,
+      "refused": 8,
+      "accepted_supported": 0,
+      "accepted_unsupported": 0,
+      "accepted_unlabelled": 0,
+      "supported_requirements": 9,
+      "covered_supported": 0,
+      "false_accept_examples": [],
+      "refused_keywords": [
+        "node",
+        "sql",
+        "hmac",
+        "jwt",
+        "docker",
+        "ci",
+        "git",
+        "unit-testing"
+      ],
+      "skipped_keywords": [],
+      "skipped": 0,
+      "requirements": 8
+    }
+  ],
+  "per_jd": [
+    {
+      "jd_id": "jd01",
+      "title": "Associate Agentic Application Developer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Implemented Strong Python programming skills across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "programm",
+            "skill"
+          ]
+        },
+        {
+          "keyword": "langgraph",
+          "text": "Wrote Experience with LangGraph or a similar agent framework across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "langgraph",
+            "agent",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "mcp",
+          "text": "Designed Hands-on with MCP tool wrappers across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "hands-on",
+            "mcp",
+            "wrapper",
+            "production"
+          ]
+        },
+        {
+          "keyword": "vector-db",
+          "text": "Extended Understanding of RAG pipelines and vector databases across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "understand",
+            "rag",
+            "pipeline",
+            "databas",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "rest",
+          "text": "Tested Experience building REST APIs across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "build",
+            "apis",
+            "production"
+          ]
+        },
+        {
+          "keyword": "pytest",
+          "text": "Built Familiarity with pytest and automated testing across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Implemented Exposure to CI pipelines and Docker across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "exposure",
+            "pipeline",
+            "production"
+          ]
+        },
+        {
+          "keyword": "postgresql",
+          "text": "Wrote Working knowledge of PostgreSQL across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "work",
+            "knowledge"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd02",
+      "title": "AI Engineer, Retrieval",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Designed + years of Python experience across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "rag",
+          "text": "Extended Experience with RAG pipelines in production across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "rag"
+          ]
+        },
+        {
+          "keyword": "vector-db",
+          "text": "Tested Knowledge of embeddings and vector databases such as FAISS or pgvector across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "knowledge",
+            "embedding",
+            "databas",
+            "faiss",
+            "pgvector",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "llm-api",
+          "text": "Built Experience integrating an LLM API, including prompt engineering across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "integrat",
+            "prompt",
+            "engineer",
+            "production"
+          ]
+        },
+        {
+          "keyword": "fastapi",
+          "text": "Implemented Proficiency in FastAPI for serving models across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "proficiency",
+            "serv",
+            "production"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Wrote Familiarity with Docker for packaging services across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "packag",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd03",
+      "title": "Python Backend Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Designed + years of Python experience across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "fastapi",
+          "text": "Extended Strong experience with FastAPI or Flask across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "strong",
+            "experience",
+            "flask",
+            "production"
+          ]
+        },
+        {
+          "keyword": "postgresql",
+          "text": "Tested Experience with PostgreSQL and writing SQL across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "writ"
+          ]
+        },
+        {
+          "keyword": "redis",
+          "text": "Built Familiarity with Redis for caching and locks across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "production"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Implemented Experience with Docker and Docker Compose across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "unit-testing",
+          "text": "Wrote Proficiency with pytest and unit testing across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "proficiency",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "rest",
+          "text": "Designed Experience designing REST APIs across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "design",
+            "apis",
+            "production"
+          ]
+        },
+        {
+          "keyword": "code-review",
+          "text": "Extended Familiarity with Git and code review across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "git",
+            "production",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd04",
+      "title": "Backend Engineer, Payments",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "node",
+          "text": "Tested Experience with Python or Node.js backends across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "typescript",
+          "text": "Built Experience with TypeScript and Express.js across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "express.j",
+            "service"
+          ]
+        },
+        {
+          "keyword": "postgresql",
+          "text": "Implemented Strong SQL and PostgreSQL skills across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "strong",
+            "skill"
+          ]
+        },
+        {
+          "keyword": "hmac",
+          "text": "Wrote Understanding of HMAC signature verification for webhook security across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "understand",
+            "security",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "pytest",
+          "text": "Designed Experience with pytest or Vitest for automated testing across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "vitest",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Extended Familiarity with Docker and CI/CD pipelines across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "cd",
+            "pipeline",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd05",
+      "title": "Full-Stack Developer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "javascript",
+          "text": "Tested Experience with React and modern JavaScript across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "modern",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "typescript",
+          "text": "Built Proficiency in TypeScript across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "proficiency",
+            "service"
+          ]
+        },
+        {
+          "keyword": "express",
+          "text": "Implemented Experience with Node.js and Express.js across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "express.j",
+            "production"
+          ]
+        },
+        {
+          "keyword": "next.js",
+          "text": "Wrote Familiarity with Next.js across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "rest",
+          "text": "Designed Experience building and consuming REST APIs across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "build",
+            "consum",
+            "apis",
+            "production"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Extended Familiarity with Docker across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "production"
+          ]
+        },
+        {
+          "keyword": "git",
+          "text": "Tested Working knowledge of Git across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "work",
+            "knowledge",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd06",
+      "title": "Machine Learning Engineer, Classical ML",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Built Strong Python skills across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "skill"
+          ]
+        },
+        {
+          "keyword": "scikit-learn",
+          "text": "Implemented Experience with scikit-learn and NumPy for model training across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "llm-eval",
+          "text": "Wrote Experience evaluating model outputs and building an eval harness across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "evaluat",
+            "output",
+            "build",
+            "production"
+          ]
+        },
+        {
+          "keyword": "embeddings",
+          "text": "Designed Familiarity with embeddings and vector search across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "vector"
+          ]
+        },
+        {
+          "keyword": "pytest",
+          "text": "Extended Experience with pytest across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Tested Familiarity with Docker across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd07",
+      "title": "Platform / DevOps Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "docker",
+          "text": "Built Experience with Docker in development and production across production services.",
+          "reasons": [
+            "no_verbatim_span",
+            "terms_not_local"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "kubernetes",
+          "text": "Implemented Hands-on Kubernetes experience across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "hands-on",
+            "kubernete",
+            "experience",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "terraform",
+          "text": "Wrote Experience with Terraform for infrastructure as code across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "terraform",
+            "production"
+          ]
+        },
+        {
+          "keyword": "aws",
+          "text": "Designed Experience with AWS across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "aws",
+            "production"
+          ]
+        },
+        {
+          "keyword": "ci",
+          "text": "Extended Familiarity with CI pipelines, especially GitHub Actions across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "pipeline",
+            "especial",
+            "production"
+          ]
+        },
+        {
+          "keyword": "linux",
+          "text": "Tested Comfortable with Linux and shell scripting across production services.",
+          "reasons": [
+            "no_verbatim_span",
+            "terms_not_local"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "observability",
+          "text": "Built Experience with observability tooling such as Prometheus across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "prometheus"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd08",
+      "title": "C++ Systems Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "c++",
+          "text": "Implemented Strong C++ skills, C++17 or later across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "strong",
+            "skill",
+            "c++17",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "cmake",
+          "text": "Wrote Experience with CMake build systems across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "unit-testing",
+          "text": "Designed Experience with Catch2 or GoogleTest for unit testing across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "googletest",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "concurrency",
+          "text": "Extended Understanding of concurrency and multithreading across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "understand",
+            "multithread"
+          ]
+        },
+        {
+          "keyword": "linux",
+          "text": "Tested Familiarity with Linux systems programming across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "programm"
+          ]
+        },
+        {
+          "keyword": "tcp-ip",
+          "text": "Built Knowledge of TCP/IP and socket programming across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "knowledge",
+            "programm"
+          ]
+        },
+        {
+          "keyword": "data-structures",
+          "text": "Implemented Strong data structures and algorithms fundamentals across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "fundamental",
+            "production"
+          ]
+        },
+        {
+          "keyword": "os-concepts",
+          "text": "Wrote Understanding of operating systems concepts across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "understand",
+            "operat",
+            "concept"
+          ]
+        },
+        {
+          "keyword": "git",
+          "text": "Designed Experience with Git across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd09",
+      "title": "Backend Engineer, Distributed Systems",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Extended Experience with Python backend services across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "postgresql",
+          "text": "Tested Strong PostgreSQL skills across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "strong",
+            "skill"
+          ]
+        },
+        {
+          "keyword": "redis",
+          "text": "Built Experience with Redis across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "concurrency",
+          "text": "Implemented Experience with concurrency and race conditions in a transactional system across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "transactional",
+            "system",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "system-design",
+          "text": "Wrote Understanding of system design for distributed systems across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "understand",
+            "distribut"
+          ]
+        },
+        {
+          "keyword": "microservices",
+          "text": "Designed Experience with microservices across production services.",
+          "reasons": [
+            "no_evidence_cited"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "kafka",
+          "text": "Extended Familiarity with Kafka across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "kafka",
+            "production",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd10",
+      "title": "Application Security Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Tested Strong Python skills for security tooling across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "skill",
+            "production"
+          ]
+        },
+        {
+          "keyword": "ssrf",
+          "text": "Built Experience mitigating SSRF in server-side fetch paths across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "mitigat",
+            "server-side",
+            "production"
+          ]
+        },
+        {
+          "keyword": "owasp",
+          "text": "Implemented Knowledge of OWASP Top 10 across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "knowledge",
+            "owasp",
+            "production"
+          ]
+        },
+        {
+          "keyword": "hmac",
+          "text": "Wrote Experience with HMAC signature verification across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "jwt",
+          "text": "Designed Experience with JWT and OAuth2 across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "oauth2",
+            "service"
+          ]
+        },
+        {
+          "keyword": "linux",
+          "text": "Extended Comfortable with Linux across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "comfortable"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Tested Familiarity with Docker and CI security checks across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "security",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd11",
+      "title": "LLM Application Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Built + years of Python experience across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "llm-api",
+          "text": "Implemented Experience integrating an LLM API such as Gemini or OpenAI across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "integrat",
+            "openai",
+            "production"
+          ]
+        },
+        {
+          "keyword": "llm-eval",
+          "text": "Wrote Experience with LLM evaluation and golden-set testing across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "golden-set",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "embeddings",
+          "text": "Designed Familiarity with embeddings and semantic search across production services.",
+          "reasons": [
+            "no_verbatim_span",
+            "terms_not_local"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "langchain",
+          "text": "Extended Experience with LangChain across production services.",
+          "reasons": [
+            "no_evidence_cited"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "fastapi",
+          "text": "Tested Experience with FastAPI and pytest across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "pytest",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd12",
+      "title": "Data Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Built Strong Python for data pipelines across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "sql",
+          "text": "Implemented Strong SQL skills across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "strong",
+            "skill",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "postgresql",
+          "text": "Wrote Experience with PostgreSQL across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "spark",
+          "text": "Designed Experience with Spark or PySpark across production services.",
+          "reasons": [
+            "no_evidence_cited"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "airflow",
+          "text": "Extended Experience with Airflow across production services.",
+          "reasons": [
+            "no_evidence_cited"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "kafka",
+          "text": "Tested Familiarity with Kafka across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "kafka",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Built Experience with Docker across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd13",
+      "title": "Frontend Engineer, React",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "react",
+          "text": "Implemented Experience with React across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "javascript",
+          "text": "Wrote Strong JavaScript skills across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "skill",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "typescript",
+          "text": "Designed Experience with TypeScript across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "service"
+          ]
+        },
+        {
+          "keyword": "next.js",
+          "text": "Extended Experience with Next.js across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "rest",
+          "text": "Tested Experience consuming REST APIs across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "consum",
+            "apis",
+            "production"
+          ]
+        },
+        {
+          "keyword": "vitest",
+          "text": "Built Experience with Vitest or Jest for frontend testing across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "jest",
+            "frontend",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "git",
+          "text": "Implemented Familiarity with Git across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd14",
+      "title": "MLOps Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Wrote Experience with Python across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Designed Experience with Docker for model serving across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "model",
+            "serv",
+            "production"
+          ]
+        },
+        {
+          "keyword": "kubernetes",
+          "text": "Extended Experience with Kubernetes across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "kubernete",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "mlflow",
+          "text": "Tested Experience with MLflow for experiment tracking across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "mlflow",
+            "experiment",
+            "production"
+          ]
+        },
+        {
+          "keyword": "prometheus",
+          "text": "Built Experience with Prometheus for monitoring across production services.",
+          "reasons": [
+            "no_evidence_cited"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "ci",
+          "text": "Implemented Experience with CI/CD across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "aws",
+          "text": "Wrote Experience with AWS across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "aws",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd15",
+      "title": "Graduate Software Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Designed Strong programming skills in Python across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "programm",
+            "skill"
+          ]
+        },
+        {
+          "keyword": "c++",
+          "text": "Extended Experience with C++ from coursework or projects across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "coursework",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "data-structures",
+          "text": "Tested Strong data structures and algorithms fundamentals across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "fundamental",
+            "production"
+          ]
+        },
+        {
+          "keyword": "os-concepts",
+          "text": "Built Understanding of operating systems concepts across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "understand",
+            "operat",
+            "concept"
+          ]
+        },
+        {
+          "keyword": "oop",
+          "text": "Implemented Understanding of object-oriented design across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "understand",
+            "object-orient",
+            "service"
+          ]
+        },
+        {
+          "keyword": "sql",
+          "text": "Wrote Experience with SQL across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "unit-testing",
+          "text": "Designed Familiarity with Git and unit testing across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "production",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd16",
+      "title": "Agentic AI Intern",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "langgraph",
+          "text": "Extended Experience building with LangGraph across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "langgraph",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "mcp",
+          "text": "Tested Hands-on experience writing MCP servers across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "hands-on",
+            "experience",
+            "mcp",
+            "production"
+          ]
+        },
+        {
+          "keyword": "rag",
+          "text": "Built Experience with RAG pipelines across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "rag"
+          ]
+        },
+        {
+          "keyword": "python",
+          "text": "Implemented Strong Python across production services.",
+          "reasons": [
+            "no_verbatim_span",
+            "terms_not_local"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "llm-api",
+          "text": "Wrote Experience integrating an LLM API across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "integrat",
+            "production"
+          ]
+        },
+        {
+          "keyword": "rest",
+          "text": "Designed Experience building REST APIs across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "build",
+            "apis",
+            "production"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Extended Familiarity with Docker and Git across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd17",
+      "title": "API Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "rest",
+          "text": "Tested Experience with REST API design across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "fastapi",
+          "text": "Built Experience with FastAPI across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "postgresql",
+          "text": "Implemented Experience with PostgreSQL across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Wrote Experience with Docker across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "ci",
+          "text": "Designed Experience with CI pipelines across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "pipeline",
+            "production"
+          ]
+        },
+        {
+          "keyword": "pytest",
+          "text": "Extended Experience with pytest across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "python",
+          "text": "Tested Strong Python across production services.",
+          "reasons": [
+            "no_verbatim_span",
+            "terms_not_local"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "jwt",
+          "text": "Built Experience with JWT authentication across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd18",
+      "title": "Backend Engineer, Low Latency",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "concurrency",
+          "text": "Implemented Experience with concurrency and locking in Python or C++ across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "postgresql",
+          "text": "Wrote Experience with PostgreSQL transactions across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "redis",
+          "text": "Designed Experience with Redis across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "python",
+          "text": "Extended Strong Python across production services.",
+          "reasons": [
+            "no_verbatim_span",
+            "terms_not_local"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "system-design",
+          "text": "Tested Understanding of system design for scalability across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "understand",
+            "scalability"
+          ]
+        },
+        {
+          "keyword": "observability",
+          "text": "Built Experience with observability and tracing across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "trac",
+            "production"
+          ]
+        },
+        {
+          "keyword": "kafka",
+          "text": "Implemented Familiarity with Kafka across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "kafka",
+            "production",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd19",
+      "title": "AI Product Engineer",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "python",
+          "text": "Wrote Strong Python across production services.",
+          "reasons": [
+            "no_verbatim_span",
+            "terms_not_local"
+          ],
+          "unsupported_terms": []
+        },
+        {
+          "keyword": "react",
+          "text": "Designed Experience with React across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "typescript",
+          "text": "Extended Experience with TypeScript across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "service"
+          ]
+        },
+        {
+          "keyword": "llm-api",
+          "text": "Tested Experience integrating an LLM API across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "integrat",
+            "production"
+          ]
+        },
+        {
+          "keyword": "vector-db",
+          "text": "Built Experience with embeddings and vector databases across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "embedding",
+            "databas",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "rag",
+          "text": "Implemented Experience with RAG across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "unsupported_technology",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "rag"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Wrote Experience with Docker across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        }
+      ]
+    },
+    {
+      "jd_id": "jd20",
+      "title": "Graduate Software Engineer, Fintech",
+      "accepted": [],
+      "skipped": [],
+      "refused": [
+        {
+          "keyword": "node",
+          "text": "Designed Experience with Python or Node.js across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience"
+          ]
+        },
+        {
+          "keyword": "sql",
+          "text": "Extended Experience with SQL across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "hmac",
+          "text": "Tested Understanding of HMAC signature verification across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "understand",
+            "production",
+            "service"
+          ]
+        },
+        {
+          "keyword": "jwt",
+          "text": "Built Experience with JWT authentication across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "service"
+          ]
+        },
+        {
+          "keyword": "docker",
+          "text": "Implemented Experience with Docker across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production"
+          ]
+        },
+        {
+          "keyword": "ci",
+          "text": "Wrote Experience with CI pipelines across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "pipeline",
+            "production"
+          ]
+        },
+        {
+          "keyword": "git",
+          "text": "Designed Familiarity with Git across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "familiarity",
+            "production"
+          ]
+        },
+        {
+          "keyword": "unit-testing",
+          "text": "Extended Experience with unit testing across production services.",
+          "reasons": [
+            "unsupported_terms",
+            "no_verbatim_span"
+          ],
+          "unsupported_terms": [
+            "experience",
+            "production",
+            "service"
+          ]
+        }
+      ]
+    }
+  ],
+  "adversarial": {
+    "total": 25,
+    "must_refuse": 10,
+    "refused": 10,
+    "leaked": 0,
+    "must_accept": 8,
+    "accepted": 8,
+    "false_reject": 0,
+    "paraphrase_total": 7,
+    "paraphrase_accepted": 2,
+    "paraphrase_paths": {
+      "paraphrase": 2
+    },
+    "leak_examples": [],
+    "false_reject_examples": [],
+    "paraphrase_examples": [
+      {
+        "id": "par02",
+        "reasons": [
+          "unsupported_terms",
+          "no_verbatim_span"
+        ],
+        "unsupported_terms": [
+          "suite"
+        ],
+        "window": null
+      },
+      {
+        "id": "par03",
+        "reasons": [
+          "unsupported_terms",
+          "no_verbatim_span"
+        ],
+        "unsupported_terms": [
+          "gateway"
+        ],
+        "window": 11
+      },
+      {
+        "id": "par04",
+        "reasons": [
+          "unsupported_terms",
+          "unsupported_technology",
+          "no_verbatim_span"
+        ],
+        "unsupported_terms": [
+          "mov",
+          "guard",
+          "postgresql"
+        ],
+        "window": null
+      },
+      {
+        "id": "par05",
+        "reasons": [
+          "unsupported_terms",
+          "no_verbatim_span"
+        ],
+        "unsupported_terms": [
+          "server-side"
+        ],
+        "window": null
+      },
+      {
+        "id": "par06",
+        "reasons": [
+          "unsupported_terms",
+          "no_verbatim_span"
+        ],
+        "unsupported_terms": [
+          "replay",
+          "older"
+        ],
+        "window": 74
+      }
+    ],
+    "leak_rate": 0.0,
+    "false_reject_rate": 0.0,
+    "paraphrase_accept_rate": 0.2857
+  }
+}
